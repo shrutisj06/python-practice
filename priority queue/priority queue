@@ -1,0 +1,20 @@
+#priority Queue
+a priority queue is  collection of elements such that each element has been
+assigned a priority.
+the order of elements are deleted and processed
+comes from the following values.
+1.An element of higher priority is processed before any
+element of lower priority.
+2.Two elements with the same priority are processed according to the
+order in which they are added in the priority queue.
+
+#operations
+push()
+pop()
+is_empty()
+size()
+
+#implementation
+using linked list concept
+using list
+using heap

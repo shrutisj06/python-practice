@@ -1,0 +1,23 @@
+variations of queue:
+1.insertion restricted
+2.deletion restricted
+
+deque is another version of queue.
+deque is double ended queue.it is a linear data structure.
+Both ends can be used for insertion and deletion.
+some deques may support random access depending upon implementation.
+
+operations on deque
+insert-front,insert rear
+delete front,delete rear
+get front,get rear
+is_empty
+size
+
+implementations of Deque
+1.using list
+2.by extending list class
+3.using doubly linked list(both sides traversal will be possible)
+4.by extending doubly linked list class
+5.using linked list concept
+

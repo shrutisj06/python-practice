@@ -1,0 +1,4 @@
+#to print a multiplication table)
+
+number=int(input("enter the number"))
+print(number)

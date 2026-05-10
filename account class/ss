@@ -1,0 +1,25 @@
+class Account:
+    def __init__(self, amount):
+        self.amount = amount
+
+    def credit(self, amount):
+        self.amount += amount
+        print("The money credited in the account is:", amount)
+
+    def debit(self, cash):
+        if cash <= self.amount:
+            self.amount -= cash
+            print("The money debited is:", cash)
+        else:
+            print("Insufficient funds. Debit operation failed.")
+
+    def get_balance(self):
+        print("The balance amount is:", self.amount)
+
+# Creating an instance of the Account class
+person1 = Account(50000)
+
+# Performing credit, debit, and getting the balance
+person1.credit(5000)
+person1.debit(2000)
+person1.get_balance()
